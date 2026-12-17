@@ -219,5 +219,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# ignore the data folder
+# ignore the data and writing folder
 data/
+writing/
